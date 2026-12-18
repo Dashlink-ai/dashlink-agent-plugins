@@ -1,0 +1,24 @@
+{
+  "name": "dashlink",
+  "displayName": "Dashlink",
+  "version": "1.0.0",
+  "description": "Official Dashlink MCP server: create and manage short links, QR codes, campaigns, App Dynamic Links and analytics from Cursor.",
+  "author": {
+    "name": "Dashlink"
+  },
+  "publisher": "Dashlink",
+  "homepage": "https://docs.dashlink.ai/dashlink-mcp",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "dashlink",
+    "mcp",
+    "short-links",
+    "qr-codes",
+    "deep-links",
+    "campaigns",
+    "analytics"
+  ],
+  "category": "productivity",
+  "mcpServers": "mcp.json"
+}

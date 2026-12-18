@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.dashlink/dashlink-mcp",
+  "title": "Dashlink",
+  "description": "Official Dashlink MCP: short links, QR codes, campaigns, App Dynamic Links and analytics.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.dashlink.ai/dashlink-mcp",
+  "icons": [
+    {
+      "src": "https://mcp.dashlink.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "640x640"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dashlink.ai/mcp"
+    }
+  ]
+}

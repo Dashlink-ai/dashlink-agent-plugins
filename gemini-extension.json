@@ -1,0 +1,10 @@
+{
+  "name": "dashlink",
+  "version": "1.0.0",
+  "description": "Official Dashlink MCP server: create and manage short links, QR codes, campaigns, App Dynamic Links and analytics.",
+  "mcpServers": {
+    "dashlink": {
+      "httpUrl": "https://mcp.dashlink.ai/mcp"
+    }
+  }
+}

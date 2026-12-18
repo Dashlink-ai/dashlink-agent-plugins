@@ -1,0 +1,23 @@
+{
+  "name": "dashlink",
+  "description": "Official Dashlink plugins for Claude Code.",
+  "owner": {
+    "name": "Dashlink",
+    "url": "https://dashlink.ai"
+  },
+  "plugins": [
+    {
+      "name": "dashlink",
+      "source": "./",
+      "description": "Official Dashlink MCP server: short links, QR codes, campaigns, App Dynamic Links and analytics.",
+      "category": "productivity",
+      "keywords": [
+        "dashlink",
+        "mcp",
+        "short-links",
+        "qr-codes",
+        "analytics"
+      ]
+    }
+  ]
+}
