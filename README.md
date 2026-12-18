@@ -1,13 +1,13 @@
 # Dashlink MCP
 
+<p align="center"><img src="assets/logo.png" alt="Dashlink logo" width="128" height="128"></p>
+
 Official [Model Context Protocol](https://modelcontextprotocol.io/) server for [Dashlink](https://dashlink.ai). Connect Claude Code, Cursor, Gemini CLI, Cline, GitHub Copilot, ChatGPT and other MCP clients to Dashlink to create and manage short links, QR codes, campaigns and App Dynamic Links, and to query analytics.
 
 This repository holds the install manifests for the hosted Dashlink MCP server. It contains no server code.
 
 - **Remote (recommended):** `https://mcp.dashlink.ai/mcp` (Streamable HTTP). Sign in with Dashlink OAuth: you sign in to Dashlink, choose an organization and approve access. No API key is needed. Clients that cannot use OAuth can send a Dashlink REST API key in the `X-API-Key` header instead.
 - **Local (stdio):** `npx -y @dashlink-ai/mcp` with a Dashlink REST API key in the `DASHLINK_API_KEY` environment variable. This needs Node.js 20 or later.
-
-<p align="center"><img src="assets/logo.png" alt="Dashlink logo" width="128" height="128"></p>
 
 ## Before you start
 
