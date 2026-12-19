@@ -3,14 +3,37 @@
   "name": "ai.dashlink/dashlink-mcp",
   "title": "Dashlink",
   "description": "Official Dashlink MCP: short links, QR codes, campaigns, App Dynamic Links and analytics.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://docs.dashlink.ai/dashlink-mcp",
+  "repository": {
+    "url": "https://github.com/Dashlink-ai/dashlink-agent-plugins",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://mcp.dashlink.ai/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "640x640"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@dashlink-ai/mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DASHLINK_API_KEY",
+          "description": "Dashlink REST API key (dlk_live_...) from the Dashlink dashboard under Settings > API Keys.",
+          "isRequired": true,
+          "isSecret": true
+        }
       ]
     }
   ],
