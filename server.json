@@ -18,25 +18,6 @@
       ]
     }
   ],
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@dashlink-ai/mcp",
-      "version": "1.0.0",
-      "runtimeHint": "npx",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "DASHLINK_API_KEY",
-          "description": "Dashlink REST API key (dlk_live_...) from the Dashlink dashboard under Settings > API Keys.",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
